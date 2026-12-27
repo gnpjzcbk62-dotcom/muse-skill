@@ -48,6 +48,21 @@ MCP（Model Context Protocol）让 Agent 能以统一方式连接外部工具和
 | [Shubhamsaboo/awesome-llm-apps](https://github.com/Shubhamsaboo/awesome-llm-apps) | 149k | 100+ AI Agent、Agent Skills 与 RAG 应用合集 |
 | [e2b-dev/awesome-ai-agents](https://github.com/e2b-dev/awesome-ai-agents) | 31k | AI 自主 Agent 清单 |
 
+## Muse 专用工具
+
+专为 Muse 生态做的开源工具：一半帮 Muse 获取信息、干活，一半让它自己发现技能、体检和管理自己。本节 Star 数为 2026-12-27 收录时的数据，仅供参考。
+
+| 项目 | Star | 用途 |
+| --- | ---: | --- |
+| [Jonnyhlkw/muse-xkit](https://github.com/Jonnyhlkw/muse-xkit) | 756 | 免登录读 X 推文、评论与主页，多语言搜索 X、追踪趋势，无需 API Key |
+| [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach) | 126k | 一个 CLI 读 Twitter、Reddit、YouTube、GitHub、Bilibili、小红书，零 API 费用 |
+| [shuo4476-ship-it/muse-active-learning](https://github.com/shuo4476-ship-it/muse-active-learning) | 731 | 主动学习技能：Muse 遇到不会的先去 GitHub 学习，经用户确认后使用，并沉淀为记忆和技能 |
+| [HUANG-J-J/muse-skill-scout](https://github.com/HUANG-J-J/muse-skill-scout) | 69 | 上 X 找被真人点赞收藏的技能仓库，回 GitHub 核实，并给有风险的 SKILL.md 标红旗 |
+| [museaigen/awesome-muse-prompts](https://github.com/museaigen/awesome-muse-prompts) | 2.1k | Muse 图片与视频提示词精选集，带效果预览、来源和结构化数据集 |
+| [masonmosen/muse-video-prompt-skill](https://github.com/masonmosen/muse-video-prompt-skill) | 1.1k | Muse Video 提示词工作流：六段模板 → 生成 → 拼接 → 抽帧核验 |
+| [zhenbai123/muse-skill-manager](https://github.com/zhenbai123/muse-skill-manager) | 104 | 技能管理中心：只读盘点已安装技能、健康体检，生成可视化管理面板 |
+| [rinke-zk/muse-doctor](https://github.com/rinke-zk/muse-doctor) | 21 | 给 Muse 工作区做体检：查密钥泄露、危险指令、失效技能与过长上下文 |
+
 ## 收录原则
 
 - 只收录真实存在、仍在维护的开源项目，收录前核实仓库与简介。
