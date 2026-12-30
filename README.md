@@ -63,6 +63,19 @@ MCP（Model Context Protocol）让 Agent 能以统一方式连接外部工具和
 | [zhenbai123/muse-skill-manager](https://github.com/zhenbai123/muse-skill-manager) | 104 | 技能管理中心：只读盘点已安装技能、健康体检，生成可视化管理面板 |
 | [rinke-zk/muse-doctor](https://github.com/rinke-zk/muse-doctor) | 21 | 给 Muse 工作区做体检：查密钥泄露、危险指令、失效技能与过长上下文 |
 
+## 前端设计（技能与库）
+
+yang 指定的前端设计标准来源：做网页时按这六个项目处理配色、排版、动态材质与物理微交互，细则已提炼为本地技能 frontend-design-standard。本节 Star 数为 2026-12-31 收录时的数据，仅供参考。
+
+| 项目 | Star | 用途 |
+| --- | ---: | --- |
+| [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill) | 135k | 给编程 Agent「品味」的技能包：艺术指导与去模板感的排版规则，替代模板感的 AI 页面 |
+| [gka/chroma.js](https://github.com/gka/chroma.js) | 10.7k | 颜色转换与色阶生成库，由一个主色推导整套协调色板 |
+| [paper-design/shaders](https://github.com/paper-design/shaders) | 4.3k | 零依赖 WebGL 着色器库：液态金属、流动渐变等动态材质 |
+| [emilkowalski/skills](https://github.com/emilkowalski/skills) | 69.4k | 设计工程技能集：微交互打磨的时长、曲线与弹簧经验规则（已安装） |
+| [motiondivision/motion](https://github.com/motiondivision/motion) | 37.9k | 现代动画库（Framer Motion 继任者），弹簧物理与手势动画 |
+| [greensock/gsap-skills](https://github.com/greensock/gsap-skills) | 20.7k | GSAP 官方 AI 技能：核心动画、ScrollTrigger 滚动编排与性能实践（已安装） |
+
 ## 收录原则
 
 - 只收录真实存在、仍在维护的开源项目，收录前核实仓库与简介。
